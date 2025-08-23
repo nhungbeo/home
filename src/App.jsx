@@ -6,10 +6,14 @@ import Skills from './components/Skills'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 import StarField from './components/StarField'
+import DynamicBackground from './components/DynamicBackground'
+import FloatingElements from './components/FloatingElements'
 
 function App() {
   return (
     <div className="cosmic-bg min-h-screen relative overflow-hidden">
+      <DynamicBackground />
+      <FloatingElements />
       <StarField />
       <Header />
       <Hero />
