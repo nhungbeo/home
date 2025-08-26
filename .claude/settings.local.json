@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:tuananh.io.vn)",
+      "WebFetch(domain:tuananhcanhve.blogspot.com)",
+      "mcp__sequential-thinking-global__sequentialthinking",
+      "Bash(mkdir:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

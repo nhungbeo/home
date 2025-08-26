@@ -1,6 +1,14 @@
 import { personalInfo } from '../data/projects'
+import { personalStory } from '../data/content'
 
 const Hero = () => {
+  const scrollToTimeline = () => {
+    const element = document.getElementById('timeline')
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' })
+    }
+  }
+
   const scrollToProjects = () => {
     const element = document.getElementById('projects')
     if (element) {
@@ -8,115 +16,86 @@ const Hero = () => {
     }
   }
 
-  const scrollToContact = () => {
-    const element = document.getElementById('contact')
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' })
-    }
-  }
-
   return (
-    <section className="relative z-10 pt-20 pb-32">
+    <section id="hero" className="relative z-10 pt-20 pb-32">
       <div className="container mx-auto px-6">
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
-          {/* Left Column - Text Content */}
-          <div className="space-y-8">
-            <div className="space-y-6">
-              <div className="text-lg text-purple-400 font-semibold">
-                👋 Xin chào, tôi là
-              </div>
-              <h1 className="text-5xl lg:text-6xl xl:text-7xl font-display font-bold leading-tight">
-                {personalInfo.name}
-                <br />
-                <span className="bg-gradient-to-r from-purple-400 via-purple-500 to-purple-600 bg-clip-text text-transparent">
-                  {personalInfo.title}
-                </span>
-              </h1>
-              
-              <p className="text-xl lg:text-2xl text-gray-300 leading-relaxed max-w-2xl">
-                {personalInfo.bio}
-              </p>
-            </div>
-
-            <div className="flex flex-col sm:flex-row gap-4">
-              <button 
-                onClick={scrollToProjects}
-                className="glow-button px-8 py-4 rounded-lg font-semibold text-white text-lg"
-              >
-                Xem Dự Án
-              </button>
-              <button 
-                onClick={scrollToContact}
-                className="px-8 py-4 rounded-lg font-semibold text-white text-lg border border-purple-500/50 hover:border-purple-400/70 transition-all duration-300"
-              >
-                Liên Hệ
-              </button>
-            </div>
-
-            <div className="flex items-center space-x-8 text-sm text-gray-400">
-              <div className="flex items-center space-x-2">
-                <div className="w-2 h-2 bg-green-400 rounded-full"></div>
-                <span>Available for Hire</span>
-              </div>
-              <div className="flex items-center space-x-2">
-                <div className="w-2 h-2 bg-blue-400 rounded-full"></div>
-                <span>React & Node.js</span>
-              </div>
-              <div className="flex items-center space-x-2">
-                <div className="w-2 h-2 bg-purple-400 rounded-full"></div>
-                <span>{personalInfo.location}</span>
-              </div>
+        <div className="text-center max-w-5xl mx-auto">
+          {/* Profile Image */}
+          <div className="mb-12 relative">
+            <img 
+              src={personalInfo.avatar} 
+              alt="Tuấn Anh" 
+              className="w-40 h-40 md:w-48 md:h-48 rounded-full mx-auto border-4 border-purple-400/50 shadow-2xl object-cover"
+              onError={(e) => {
+                e.target.src = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' fill='%236366f1'/%3E%3Ctext x='100' y='110' font-family='Arial' font-size='60' fill='white' text-anchor='middle'%3E👨‍💻%3C/text%3E%3C/svg%3E";
+              }}
+            />
+            <div className="absolute -bottom-2 -right-2 w-12 h-12 bg-gradient-to-br from-green-400 to-emerald-500 rounded-full flex items-center justify-center shadow-lg animate-pulse">
+              <span className="text-white text-lg">🚀</span>
             </div>
           </div>
 
-          {/* Right Column - Visual Content */}
-          <div className="relative">
-            {/* Code Preview Card */}
-            <div className="gradient-card rounded-xl p-6 backdrop-blur-sm">
-              <div className="flex items-center space-x-2 mb-4">
-                <div className="w-3 h-3 bg-red-500 rounded-full"></div>
-                <div className="w-3 h-3 bg-yellow-500 rounded-full"></div>
-                <div className="w-3 h-3 bg-green-500 rounded-full"></div>
-                <div className="flex-1 text-center">
-                  <span className="text-gray-400 text-sm">VS Code - portfolio.js</span>
-                </div>
-              </div>
-              
-              <div className="bg-gray-900/50 rounded-lg p-4 font-mono text-sm">
-                <div className="text-gray-500">// Current projects in development</div>
-                <div className="text-blue-400 mt-2">const projects = {`{`}</div>
-                <div className="text-green-400 ml-4">aiPromptGenerator: 'completed',</div>
-                <div className="text-green-400 ml-4">portfolioWebsite: 'in-progress',</div>
-                <div className="text-yellow-400 ml-4">nextBigIdea: 'planning'</div>
-                <div className="text-blue-400">{`}`}</div>
-                <div className="text-purple-400 mt-2">// Ready to create something amazing!</div>
-              </div>
-              
-              <div className="mt-4 flex items-center space-x-2">
-                <div className="w-2 h-2 bg-green-400 rounded-full animate-pulse"></div>
-                <span className="text-sm text-gray-300">Currently coding...</span>
-              </div>
-            </div>
+          {/* Greeting & Title */}
+          <div className="space-y-6 mb-12">
+            <h2 className="text-2xl md:text-3xl text-purple-300 font-semibold">
+              {personalStory.heroGreeting}
+            </h2>
+            
+            <h1 className="text-4xl md:text-6xl xl:text-7xl font-display font-bold leading-tight text-white">
+              {personalStory.tagline}
+            </h1>
+            
+            <p className="text-xl md:text-2xl text-gray-300 leading-relaxed max-w-4xl mx-auto">
+              {personalStory.subtitle}
+            </p>
+          </div>
 
-            {/* Floating Avatar/Profile */}
-            <div className="absolute -top-8 -right-8 animate-float">
-              <div className="w-24 h-24 bg-gradient-to-br from-purple-400 to-purple-600 rounded-2xl flex items-center justify-center shadow-2xl">
-                <div className="text-white text-3xl">👨‍💻</div>
-              </div>
-            </div>
+          {/* CTA Buttons */}
+          <div className="flex flex-col sm:flex-row gap-6 justify-center mb-12">
+            <button 
+              onClick={scrollToTimeline}
+              className="glow-button px-10 py-4 rounded-full font-semibold text-white text-lg shadow-lg hover:shadow-purple-500/25 transition-all duration-300"
+            >
+              Đọc câu chuyện
+            </button>
+            <button 
+              onClick={scrollToProjects}
+              className="px-10 py-4 rounded-full font-semibold text-white text-lg border-2 border-purple-400 hover:bg-purple-400 hover:text-white transition-all duration-300"
+            >
+              Xem dự án
+            </button>
+          </div>
 
-            {/* Tech Stack Floating Elements */}
-            <div className="absolute -bottom-4 -left-4 w-16 h-16 bg-blue-500/20 rounded-full animate-pulse flex items-center justify-center">
-              <span className="text-blue-400 text-xl">⚛️</span>
+          {/* Status Indicators */}
+          <div className="flex flex-wrap items-center justify-center gap-6 text-sm text-gray-400">
+            <div className="flex items-center space-x-2">
+              <div className="w-2 h-2 bg-green-400 rounded-full animate-pulse"></div>
+              <span>Available for collaboration</span>
             </div>
-            <div className="absolute top-1/2 -right-8 w-8 h-8 bg-green-500/30 rounded-full animate-bounce flex items-center justify-center">
-              <span className="text-green-400 text-sm">🟢</span>
+            <div className="flex items-center space-x-2">
+              <div className="w-2 h-2 bg-blue-400 rounded-full"></div>
+              <span>React & Node.js</span>
             </div>
-            <div className="absolute top-1/4 -left-6 w-10 h-10 bg-yellow-500/20 rounded-full animate-pulse flex items-center justify-center">
-              <span className="text-yellow-400 text-lg">⚡</span>
+            <div className="flex items-center space-x-2">
+              <div className="w-2 h-2 bg-purple-400 rounded-full"></div>
+              <span>{personalInfo.location}</span>
             </div>
           </div>
         </div>
+      </div>
+
+      {/* Floating Tech Icons */}
+      <div className="absolute top-1/4 left-10 w-16 h-16 bg-blue-500/10 rounded-full animate-pulse flex items-center justify-center opacity-60">
+        <span className="text-blue-400 text-2xl">⚛️</span>
+      </div>
+      <div className="absolute top-3/4 right-20 w-12 h-12 bg-green-500/10 rounded-full animate-bounce flex items-center justify-center opacity-60">
+        <span className="text-green-400 text-xl">🟢</span>
+      </div>
+      <div className="absolute top-1/2 left-1/4 w-8 h-8 bg-yellow-500/10 rounded-full animate-pulse flex items-center justify-center opacity-40">
+        <span className="text-yellow-400">⚡</span>
+      </div>
+      <div className="absolute top-1/3 right-10 w-10 h-10 bg-purple-500/10 rounded-full animate-pulse flex items-center justify-center opacity-50">
+        <span className="text-purple-400 text-lg">🎮</span>
       </div>
     </section>
   )
