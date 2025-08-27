@@ -1,0 +1,17 @@
+{
+  "name": "Tuấn Anh",
+  "title": "Full Stack Developer", 
+  "subtitle": "Từ thất bại đến code - Câu chuyện một dev hàng tồn kho",
+  "email": "contact@tuananh.io.vn",
+  "location": "Vietnam",
+  "avatar": "/images/hero/portrait.jpg",
+  "bio": "Từng là 'học sinh cá tép', thất nghiệp nhiều lần, giờ là Full Stack Developer. Tôi tin rằng không ai là 'hàng tồn kho' - chỉ cần đủ 'lì đòn' và không bỏ cuộc. Dạy lập trình miễn phí, làm app có ích cho đời sống.",
+  "social": {
+    "github": "https://github.com/tuananh-dev",
+    "linkedin": "https://linkedin.com/in/tuananh-dev", 
+    "facebook": "https://facebook.com/tuananh.dev",
+    "youtube": "https://www.youtube.com/@anhnstvlog_studywhithme941",
+    "email": "mailto:contact@tuananh.io.vn",
+    "website": "https://tuananh.io.vn"
+  }
+}

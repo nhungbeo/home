@@ -58,7 +58,7 @@ export default function SocialHub() {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
           {Object.entries(socialLinks).map(([platform, info]) => (
             <a
               key={platform}
@@ -121,14 +121,6 @@ export default function SocialHub() {
               className="bg-gradient-to-r from-blue-600 to-blue-700 text-white px-6 py-3 rounded-full hover:from-blue-700 hover:to-blue-800 transition-all duration-300 shadow-lg"
             >
               👥 Follow Facebook
-            </a>
-            <a 
-              href={socialLinks.github.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="bg-gradient-to-r from-gray-700 to-gray-800 text-white px-6 py-3 rounded-full hover:from-gray-800 hover:to-gray-900 transition-all duration-300 shadow-lg"
-            >
-              ⚡ Star GitHub
             </a>
           </div>
         </div>

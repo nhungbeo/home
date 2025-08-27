@@ -1,6 +1,6 @@
 export const personalStory = {
   tagline: "Từ thất bại đến code - Câu chuyện một dev hàng tồn kho",
-  subtitle: "Từng là 'học sinh cá tép', thất nghiệp nhiều lần, giờ là Full Stack Developer ở Vinh, Nghệ An. Tôi tin rằng không ai là 'hàng tồn kho' - chỉ cần đủ 'lì đòn' và không bỏ cuộc.",
+  subtitle: "Từng là 'học sinh cá tép', thất nghiệp nhiều lần, giờ là Full Stack Developer. Tôi tin rằng không ai là 'hàng tồn kho' - chỉ cần đủ 'lì đòn' và không bỏ cuộc.",
   heroGreeting: "👋 Xin chào, tôi là Tuấn Anh",
   
   timeline: [
@@ -42,7 +42,7 @@ export const personalStory = {
     {
       year: "2022-2024",
       title: "Full Stack Dev",
-      description: "Công ty tại Vinh, dạy học thêm. Giấc mơ trở thành hiện thực, nhưng hành trình vẫn còn dài.",
+      description: "Làm fulltime, dạy học thêm. Giấc mơ trở thành hiện thực, nhưng hành trình vẫn còn dài.",
       icon: "🚀",
       image: "/images/timeline/current.jpg"
     }
@@ -84,7 +84,7 @@ export const personalStory = {
 
   socialLinks: {
     youtube: {
-      url: "https://youtube.com/@tuananh-dev",
+      url: "https://www.youtube.com/@anhnstvlog_studywhithme941",
       label: "YouTube Channel",
       description: "Video coding, chia sẻ kinh nghiệm, live coding",
       stats: "Subscribe để theo dõi journey",
@@ -96,27 +96,6 @@ export const personalStory = {
       description: "Cập nhật hàng ngày, story đời dev, Q&A",
       stats: "Kết nối trên Facebook",
       icon: "👥"
-    },
-    linkedin: {
-      url: "https://linkedin.com/in/tuananh-dev",
-      label: "LinkedIn", 
-      description: "Professional updates, networking",
-      stats: "Professional networking",
-      icon: "💼"
-    },
-    github: {
-      url: "https://github.com/tuananh-dev",
-      label: "GitHub",
-      description: "Open source projects, code repositories", 
-      stats: "Xem code của tôi",
-      icon: "⚡"
-    },
-    email: {
-      url: "mailto:contact@tuananh.io.vn",
-      label: "Email",
-      description: "Liên hệ trực tiếp",
-      stats: "Email trực tiếp", 
-      icon: "📧"
     }
   },
 
@@ -204,7 +183,7 @@ export const blogPosts = [
   },
   {
     title: "Tại sao tôi dạy lập trình miễn phí",
-    excerpt: "Chia sẻ kinh nghiệm và kết nối cộng đồng dev Nghệ An. Câu chuyện về việc giving back.",
+    excerpt: "Chia sẻ kinh nghiệm và kết nối cộng đồng developer Việt Nam. Câu chuyện về việc giving back.",
     url: "https://tuananhcanhve.blogspot.com/2024/11/tai-sao-toi-day-lap-trinh-mien-phi.html",
     date: "2024-11",
     readTime: "4 phút đọc",
@@ -292,7 +271,7 @@ export const communityMessages = [
   {
     message: "Anh Tuấn dạy rất dễ hiểu, không academic mà thực tế",
     author: "Học viên A",
-    location: "Vinh University",
+    location: "University",
     avatar: "/images/community/student-1.jpg"
   },
   {

@@ -1,0 +1,101 @@
+{
+  "navigation": {
+    "home": "Trang chủ",
+    "about": "Giới thiệu",
+    "projects": "Dự án",
+    "skills": "Kỹ năng",
+    "blog": "Blog",
+    "contact": "Liên hệ"
+  },
+  "hero": {
+    "greeting": "Xin chào, tôi là",
+    "subtitle": "Từ thất bại đến code - Câu chuyện một dev hàng tồn kho",
+    "cta": {
+      "viewProjects": "Xem dự án",
+      "contact": "Liên hệ"
+    }
+  },
+  "about": {
+    "title": "Về tôi",
+    "subtitle": "Câu chuyện của một developer từ Nghệ An",
+    "downloadCV": "Tải CV",
+    "stats": {
+      "projects": "Dự án hoàn thành",
+      "experience": "Năm kinh nghiệm",
+      "technologies": "Công nghệ sử dụng",
+      "coffees": "Cốc cà phê đã uống"
+    }
+  },
+  "projects": {
+    "title": "Dự án",
+    "subtitle": "Những sản phẩm tôi đã xây dựng",
+    "filterAll": "Tất cả",
+    "buttons": {
+      "viewLive": "Xem demo",
+      "viewCode": "Mã nguồn"
+    },
+    "featured": "Dự án nổi bật"
+  },
+  "skills": {
+    "title": "Kỹ năng",
+    "subtitle": "Những công nghệ tôi sử dụng hàng ngày",
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend", 
+      "tools": "Công cụ"
+    }
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Chia sẻ kinh nghiệm và kiến thức",
+    "readMore": "Đọc thêm",
+    "categories": {
+      "all": "Tất cả",
+      "story": "Câu chuyện",
+      "tutorial": "Hướng dẫn",
+      "motivation": "Động lực",
+      "project": "Dự án",
+      "sharing": "Chia sẻ"
+    }
+  },
+  "contact": {
+    "title": "Liên hệ",
+    "subtitle": "Hãy kết nối và trò chuyện cùng tôi",
+    "form": {
+      "name": "Tên của bạn",
+      "email": "Email",
+      "message": "Tin nhắn",
+      "send": "Gửi tin nhắn",
+      "sending": "Đang gửi...",
+      "success": "Tin nhắn đã được gửi thành công!",
+      "error": "Có lỗi xảy ra, vui lòng thử lại."
+    },
+    "info": {
+      "location": "Vị trí",
+      "email": "Email",
+      "social": "Mạng xã hội"
+    }
+  },
+  "footer": {
+    "copyright": "Được làm với ❤️ bởi",
+    "description": "Full Stack Developer. Luôn sẵn sàng học hỏi và chia sẻ.",
+    "quickLinks": "Liên kết nhanh",
+    "socialMedia": "Mạng xã hội"
+  },
+  "common": {
+    "loading": "Đang tải...",
+    "error": "Có lỗi xảy ra",
+    "retry": "Thử lại",
+    "close": "Đóng",
+    "next": "Tiếp theo",
+    "previous": "Trước đó",
+    "viewAll": "Xem tất cả",
+    "showMore": "Hiển thị thêm",
+    "showLess": "Thu gọn"
+  },
+  "seo": {
+    "defaultTitle": "Tuấn Anh - Full Stack Developer",
+    "defaultDescription": "Portfolio của Tuấn Anh - Full Stack Developer. Chuyên về React, Node.js và các công nghệ web hiện đại.",
+    "keywords": "Full Stack Developer, React, Node.js, JavaScript, Web Development, Nghệ An, Vinh"
+  }
+}

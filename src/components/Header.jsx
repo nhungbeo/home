@@ -13,7 +13,7 @@ const Header = () => {
   }
 
   return (
-    <header className="relative z-50 w-full bg-transparent">
+    <header className="fixed top-0 left-0 right-0 z-50 w-full bg-black/80 backdrop-blur-md border-b border-purple-500/20">
       <div className="container mx-auto px-6 py-6">
         <nav className="flex items-center justify-between">
           {/* Logo */}
@@ -26,16 +26,16 @@ const Header = () => {
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-8">
-            <button onClick={() => scrollToSection('about')} className="text-gray-300 hover:text-white transition-colors">About</button>
+            <button onClick={() => scrollToSection('timeline')} className="text-gray-300 hover:text-white transition-colors">Story</button>
             <button onClick={() => scrollToSection('projects')} className="text-gray-300 hover:text-white transition-colors">Projects</button>
-            <button onClick={() => scrollToSection('skills')} className="text-gray-300 hover:text-white transition-colors">Skills</button>
-            <button onClick={() => scrollToSection('contact')} className="text-gray-300 hover:text-white transition-colors">Contact</button>
+            <button onClick={() => scrollToSection('blog')} className="text-gray-300 hover:text-white transition-colors">Blog</button>
+            <button onClick={() => scrollToSection('social')} className="text-gray-300 hover:text-white transition-colors">Social</button>
           </div>
 
           {/* CTA Button */}
           <div className="hidden md:flex items-center space-x-4">
             <a 
-              href={personalInfo.social.github} 
+              href={personalInfo.social?.github} 
               target="_blank" 
               rel="noopener noreferrer"
               className="text-gray-300 hover:text-white transition-colors"
@@ -45,10 +45,10 @@ const Header = () => {
               </svg>
             </a>
             <button 
-              onClick={() => scrollToSection('contact')} 
+              onClick={() => scrollToSection('social')} 
               className="glow-button px-6 py-3 rounded-lg font-semibold text-white"
             >
-              Hire Me
+              Kết nối
             </button>
           </div>
 
@@ -67,15 +67,15 @@ const Header = () => {
         {isMenuOpen && (
           <div className="md:hidden mt-4 pb-4 border-t border-purple-500/30">
             <div className="flex flex-col space-y-4 pt-4">
-              <button onClick={() => scrollToSection('about')} className="text-gray-300 hover:text-white transition-colors text-left">About</button>
+              <button onClick={() => scrollToSection('timeline')} className="text-gray-300 hover:text-white transition-colors text-left">Story</button>
               <button onClick={() => scrollToSection('projects')} className="text-gray-300 hover:text-white transition-colors text-left">Projects</button>
-              <button onClick={() => scrollToSection('skills')} className="text-gray-300 hover:text-white transition-colors text-left">Skills</button>
-              <button onClick={() => scrollToSection('contact')} className="text-gray-300 hover:text-white transition-colors text-left">Contact</button>
+              <button onClick={() => scrollToSection('blog')} className="text-gray-300 hover:text-white transition-colors text-left">Blog</button>
+              <button onClick={() => scrollToSection('social')} className="text-gray-300 hover:text-white transition-colors text-left">Social</button>
               <button 
-                onClick={() => scrollToSection('contact')} 
+                onClick={() => scrollToSection('social')} 
                 className="glow-button px-6 py-3 rounded-lg font-semibold text-white w-fit"
               >
-                Hire Me
+                Kết nối
               </button>
             </div>
           </div>

@@ -22,7 +22,7 @@ export default function LifeGallery() {
       src: "/images/gallery/coffee-code.jpg",
       alt: "Code tại café",
       title: "Cafe Coding",
-      description: "Đổi không gian làm việc ở các quán cà phê Vinh"
+      description: "Đổi không gian làm việc ở các quán cà phê"
     },
     {
       src: "/images/gallery/books.jpg",
@@ -51,7 +51,7 @@ export default function LifeGallery() {
             📷 Ảnh đời thường
           </h2>
           <p className="text-gray-300 text-lg max-w-2xl mx-auto">
-            Góc nhìn đời thường của một dev ở Vinh. Cuộc sống không chỉ có code, 
+            Góc nhìn đời thường của một developer. Cuộc sống không chỉ có code, 
             mà còn có những khoảnh khắc đơn giản và ý nghĩa.
           </p>
         </div>
@@ -108,7 +108,7 @@ export default function LifeGallery() {
           <div className="bg-white/5 backdrop-blur-sm rounded-lg p-6 text-center border border-purple-400/20">
             <div className="text-3xl font-bold text-blue-300 mb-2">🏠</div>
             <div className="text-xl font-semibold text-white">Local Life</div>
-            <div className="text-sm text-gray-400">Cuộc sống ở Vinh, Nghệ An</div>
+            <div className="text-sm text-gray-400">Cuộc sống của tôi</div>
           </div>
           <div className="bg-white/5 backdrop-blur-sm rounded-lg p-6 text-center border border-purple-400/20">
             <div className="text-3xl font-bold text-green-300 mb-2">💻</div>
@@ -134,8 +134,8 @@ export default function LifeGallery() {
             <div>
               <h4 className="text-lg font-semibold text-white mb-3">🏠 Local Pride</h4>
               <p className="text-gray-300 text-sm leading-relaxed">
-                Vinh có thể không phải Hà Nội hay Sài Gòn, nhưng đây là nơi tôi trưởng thành và làm việc. 
-                Tech không chỉ có ở thành phố lớn.
+                Tôi tin rằng tech có thể được làm ở bất kỳ đâu, không nhất thiết phải ở thành phố lớn. 
+                Quan trọng là đam mê và kiên trì.
               </p>
             </div>
           </div>

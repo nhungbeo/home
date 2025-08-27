@@ -1,6 +1,8 @@
-import { personalInfo } from '../data/projects'
+import { usePersonalInfo } from '../hooks/useContent'
 
 const About = () => {
+  const personalInfo = usePersonalInfo()
+  
   return (
     <section id="about" className="relative z-10 py-32">
       <div className="container mx-auto px-6">
@@ -21,7 +23,7 @@ const About = () => {
                 {/* Social Links */}
                 <div className="flex justify-center space-x-4 pt-4">
                   <a 
-                    href={personalInfo.social.github} 
+                    href={personalInfo.social?.github} 
                     target="_blank" 
                     rel="noopener noreferrer"
                     className="w-10 h-10 bg-gray-700/50 rounded-lg flex items-center justify-center hover:bg-purple-500/30 transition-all duration-300"
@@ -31,7 +33,7 @@ const About = () => {
                     </svg>
                   </a>
                   <a 
-                    href={personalInfo.social.linkedin} 
+                    href={personalInfo.social?.linkedin} 
                     target="_blank" 
                     rel="noopener noreferrer"
                     className="w-10 h-10 bg-gray-700/50 rounded-lg flex items-center justify-center hover:bg-purple-500/30 transition-all duration-300"
@@ -41,7 +43,7 @@ const About = () => {
                     </svg>
                   </a>
                   <a 
-                    href={personalInfo.social.email} 
+                    href={personalInfo.social?.email} 
                     className="w-10 h-10 bg-gray-700/50 rounded-lg flex items-center justify-center hover:bg-purple-500/30 transition-all duration-300"
                   >
                     <svg className="w-5 h-5 text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">

@@ -4,7 +4,17 @@
       "WebFetch(domain:tuananh.io.vn)",
       "WebFetch(domain:tuananhcanhve.blogspot.com)",
       "mcp__sequential-thinking-global__sequentialthinking",
-      "Bash(mkdir:*)"
+      "Bash(mkdir:*)",
+      "Bash(npm install:*)",
+      "Bash(git checkout:*)",
+      "Bash(mkdir:*)",
+      "Bash(npm run build:*)",
+      "Bash(git add:*)",
+      "Bash(npm run dev:*)",
+      "Bash(copy:*)",
+      "Bash(claude mcp add puppeteer:*)",
+      "Bash(claude mcp add:*)",
+      "mcp__puppeteer__puppeteer_connect_active_tab"
     ],
     "deny": [],
     "ask": []

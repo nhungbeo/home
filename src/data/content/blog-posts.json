@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "title": "Xin chào, tôi là dev hàng tồn kho",
+    "category": "Câu chuyện",
+    "excerpt": "Câu chuyện tự học lập trình từ con số 0, thật bại và những bài học. Từ 'cá tép' đến Full Stack Developer.",
+    "readTime": "5 phút đọc",
+    "date": "2025-03",
+    "slug": "dev-hang-ton-kho",
+    "tags": ["story", "learning", "motivation"]
+  },
+  {
+    "id": 2,
+    "title": "Tự học JavaScript qua YouTube - Roadmap chi tiết",
+    "category": "Hướng dẫn",
+    "excerpt": "Từ biến, hàm đến React - lộ trình 6 tháng từ newbie to job ready. Miễn phí 100%.",
+    "readTime": "8 phút đọc",
+    "date": "2025-02",
+    "slug": "hoc-javascript-youtube",
+    "tags": ["javascript", "tutorial", "roadmap"]
+  },
+  {
+    "id": 3,
+    "title": "Làm sao để không bỏ cuộc khi học code",
+    "category": "Động lực",
+    "excerpt": "5 tips từ người đã từng muốn bỏ cuộc 100 lần. Mindset và phương pháp để vượt qua giai đoạn khó khăn.",
+    "readTime": "6 phút đọc",
+    "date": "2025-01",
+    "slug": "khong-bo-cuoc-khi-hoc-code",
+    "tags": ["motivation", "mindset", "tips"]
+  },
+  {
+    "id": 4,
+    "title": "Side project đầu tiên: AI Prompt Generator",
+    "category": "Dự án",
+    "excerpt": "Tech stack, challenges, và bài học từ dự án đầu tay. Từ ý tưởng đến production.",
+    "readTime": "10 phút đọc",
+    "date": "2024-12",
+    "slug": "side-project-ai-prompt-generator",
+    "tags": ["project", "ai", "react", "learning"]
+  },
+  {
+    "id": 5,
+    "title": "Tại sao tôi dạy lập trình miễn phí",
+    "category": "Chia sẻ",
+    "excerpt": "Chia sẻ kinh nghiệm và kết nối cộng đồng developer Việt Nam. Câu chuyện về việc giving back.",
+    "readTime": "4 phút đọc",
+    "date": "2024-11",
+    "slug": "day-lap-trinh-mien-phi",
+    "tags": ["sharing", "community", "teaching"]
+  }
+]

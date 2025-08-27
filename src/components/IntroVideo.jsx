@@ -95,7 +95,7 @@ export default function IntroVideo() {
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a 
-              href="https://youtube.com/@tuananh-dev"
+              href="https://www.youtube.com/@anhnstvlog_studywhithme941"
               target="_blank"
               rel="noopener noreferrer"
               className="bg-gradient-to-r from-red-600 to-red-700 text-white px-8 py-3 rounded-full hover:from-red-700 hover:to-red-800 transition-all duration-300 shadow-lg flex items-center justify-center gap-2"

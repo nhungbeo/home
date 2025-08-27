@@ -1,9 +1,10 @@
 import { useState, useEffect } from 'react'
-import { skills } from '../data/projects'
+import { useSkills } from '../hooks/useContent'
 
 const Skills = () => {
   const [activeTab, setActiveTab] = useState('frontend')
   const [animatedSkills, setAnimatedSkills] = useState({})
+  const { skills } = useSkills()
 
   // Animate skill bars when component mounts
   useEffect(() => {
@@ -18,7 +19,7 @@ const Skills = () => {
     }, 500)
 
     return () => clearTimeout(timer)
-  }, [])
+  }, [skills])
 
   const SkillBar = ({ skill }) => {
     const animatedLevel = animatedSkills[skill.name] || 0

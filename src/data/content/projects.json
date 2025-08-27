@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "AI Prompt Generator",
+    "url": "https://prompt.tuananh.io.vn",
+    "description": "Làm để giúp bạn bè tạo prompt cho AI art. Dùng Google Gemini API, hoàn toàn miễn phí. Thực tế là tôi cũng mới tập tành AI nên làm thử.",
+    "tech": ["React", "Google Gemini API", "Tailwind CSS", "JavaScript"],
+    "image": "/images/projects/ai-prompt.jpg",
+    "github": "https://github.com/tuananh-dev/prompt-generator",
+    "featured": true,
+    "category": "AI Tools",
+    "year": "2024"
+  },
+  {
+    "id": 2,
+    "name": "Website cá nhân này",
+    "url": "#",
+    "description": "Website này đây! Từ template cosmic chuyển thành câu chuyện cá nhân. Tự design và code từ đầu, kể story thật chứ không màu mè.",
+    "tech": ["React", "Vite", "Tailwind CSS", "JavaScript"],
+    "image": "/images/projects/portfolio.jpg",
+    "github": "https://github.com/tuananh-dev/home",
+    "featured": true,
+    "category": "Web Development",
+    "year": "2024"
+  },
+  {
+    "id": 3,
+    "name": "E-commerce Platform",
+    "url": "#",
+    "description": "Side project bán hàng online cho shop nhỏ ở Vinh. Tích hợp VNPay vì khách Việt Nam quen dùng, không phải Stripe.",
+    "tech": ["Next.js", "Node.js", "MongoDB", "VNPay"],
+    "image": "/images/projects/ecommerce.jpg",
+    "github": "https://github.com/tuananh-dev/ecommerce",
+    "featured": false,
+    "category": "Full Stack",
+    "year": "2023"
+  },
+  {
+    "id": 4,
+    "name": "Task Management App",
+    "url": "#",
+    "description": "Ứng dụng quản lý công việc với real-time collaboration và notifications",
+    "tech": ["Vue.js", "Express.js", "Socket.io", "PostgreSQL"],
+    "image": "/images/taskmanager.jpg",
+    "github": "https://github.com/username/task-manager",
+    "featured": false,
+    "category": "Full Stack",
+    "year": "2023"
+  },
+  {
+    "id": 5,
+    "name": "Weather Dashboard",
+    "url": "#",
+    "description": "Dashboard thời tiết với data visualization và forecasting",
+    "tech": ["React", "Chart.js", "OpenWeather API", "CSS3"],
+    "image": "/images/weather.jpg",
+    "github": "https://github.com/username/weather-dashboard",
+    "featured": false,
+    "category": "API Integration",
+    "year": "2023"
+  }
+]
